@@ -1,0 +1,7 @@
+{
+  "name": "SepsisGuard AI",
+  "description": "A multimodal Predictive AI Monitor for early sepsis detection using sensor fusion of vital signs and visual cues.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
